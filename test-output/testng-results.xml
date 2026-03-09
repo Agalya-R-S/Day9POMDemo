@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-23T09:03:07 IST" name="Default suite" finished-at="2026-02-23T09:03:16 IST" duration-ms="9145">
+    <groups>
+    </groups>
+    <test started-at="2026-02-23T09:03:07 IST" name="Default test" finished-at="2026-02-23T09:03:16 IST" duration-ms="9145">
+      <class name="testScripts.PlaceOrderTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testScripts.PlaceOrderTest@173ed316]" started-at="2026-02-23T09:03:07 IST" name="setup" finished-at="2026-02-23T09:03:12 IST" duration-ms="5508" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validLoginTest()[pri:1, instance:testScripts.PlaceOrderTest@173ed316]" started-at="2026-02-23T09:03:12 IST" name="validLoginTest" finished-at="2026-02-23T09:03:13 IST" duration-ms="869" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginTest -->
+        <test-method signature="addItemTest()[pri:2, instance:testScripts.PlaceOrderTest@173ed316]" started-at="2026-02-23T09:03:13 IST" name="addItemTest" finished-at="2026-02-23T09:03:14 IST" duration-ms="1284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addItemTest -->
+        <test-method signature="itemsAddedTest()[pri:3, instance:testScripts.PlaceOrderTest@173ed316]" started-at="2026-02-23T09:03:14 IST" name="itemsAddedTest" finished-at="2026-02-23T09:03:15 IST" duration-ms="298" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- itemsAddedTest -->
+        <test-method signature="addressPage()[pri:4, instance:testScripts.PlaceOrderTest@173ed316]" started-at="2026-02-23T09:03:15 IST" name="addressPage" finished-at="2026-02-23T09:03:16 IST" duration-ms="952" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addressPage -->
+      </class> <!-- testScripts.PlaceOrderTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
